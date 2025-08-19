@@ -1,0 +1,20 @@
+.navbar{
+    background-color: #a71919;
+    padding: 2%;
+}
+
+.navbar-brand{
+    color: #ffffff;
+}
+
+.container-fluid{
+    padding: 2%;
+}
+
+form{
+    padding: 2%;
+}
+
+.form-control{
+    margin-bottom: 2%;
+}
